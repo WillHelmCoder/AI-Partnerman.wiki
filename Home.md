@@ -5,15 +5,22 @@
 Id, Name, Email, Role (ADMIN, ENTREPRENEUR, INVESTOR), PasswordHash, ...
 ### Methods: 
 ChangePassword(), AssignRole(), etc.
-Project:
+## Project:
 Properties: Id, Name, Description, Entrepreneur (UserId FK), FundingGoal, CurrentFundingAmount, ...
-Methods: AddFunding(), CompleteFunding(), etc.
-Investment:
-Properties: Id, Investor (UserId FK), ProjectId, Amount, InvestmentDate, ...
-Methods: Refund(), etc.
-InvestmentConditions:
-Properties: Id, ProjectId, MinimumInvestmentAmount, MaximumInvestmentAmount, Terms, ...
-Methods: ValidateInvestment(), etc.
+### Methods: 
+AddFunding(), CompleteFunding(), etc.
+
+## Investment:
+### Properties: 
+Id, Investor (UserId FK), ProjectId, Amount, InvestmentDate, ...
+### Methods: 
+Refund(), etc.
+
+## InvestmentConditions:
+### Properties: 
+Id, ProjectId, MinimumInvestmentAmount, MaximumInvestmentAmount, Terms, ...
+### Methods: 
+ValidateInvestment(), etc.
 2. Value Objects:
 Money: Amount, Currency.
 Email: Value.
