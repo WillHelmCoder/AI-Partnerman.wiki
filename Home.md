@@ -1,8 +1,10 @@
 
-1. Entities:
-User:
-Properties: Id, Name, Email, Role (ADMIN, ENTREPRENEUR, INVESTOR), PasswordHash, ...
-Methods: ChangePassword(), AssignRole(), etc.
+# Entities:
+## User:
+### Properties: 
+Id, Name, Email, Role (ADMIN, ENTREPRENEUR, INVESTOR), PasswordHash, ...
+### Methods: 
+ChangePassword(), AssignRole(), etc.
 Project:
 Properties: Id, Name, Description, Entrepreneur (UserId FK), FundingGoal, CurrentFundingAmount, ...
 Methods: AddFunding(), CompleteFunding(), etc.
